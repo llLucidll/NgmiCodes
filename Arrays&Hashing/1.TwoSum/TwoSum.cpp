@@ -1,0 +1,21 @@
+#include <stdlib.h>
+#include <unordered_map>
+#include <vector>
+
+class Solution {
+public:
+  std::vector<int> twoSum(std::vector<int> &nums, int target) {
+    std::unordered_map<int, int> hash;
+    for (int i = 0; i < nums.size(); i++) {
+      hash[nums[i]] = i;
+    }
+
+    for (int i = 0; i < nums.size(); i++) {
+      int complement = target - nums[i];
+      if (hash.find(complement) != hash.end() && hash[complement] != i) {
+        return {i, hash[complement]};
+      }
+    }
+    return {};
+  }
+};

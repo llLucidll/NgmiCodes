@@ -7,4 +7,5 @@ class Solution:
                 return checked[check], i
             else:
                 checked[n] = i
-        
+
+
