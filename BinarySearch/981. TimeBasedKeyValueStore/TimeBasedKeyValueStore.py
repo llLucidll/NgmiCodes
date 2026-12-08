@@ -18,6 +18,6 @@ class TimeMap:
                 res = self.cache[m][0]
                 l = m + 1
             else:
-                r = r - 1
+                r = m - 1
         return res
 
